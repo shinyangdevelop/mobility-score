@@ -1,8 +1,8 @@
 import os
 import json
 
-json_dir = "data\\train\\labels\\json"
-output_dir = "data\\train\\labels\\txt"
+json_dir = "dataset\\val\\labels\\json"
+output_dir = "dataset\\val\\labels\\txt"
 os.makedirs(output_dir, exist_ok = True)
 
 class_id = 0
